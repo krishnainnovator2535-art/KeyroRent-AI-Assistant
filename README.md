@@ -91,6 +91,8 @@ Note: Evaluation results apply to the current test dataset and do not guarantee 
 
 - **Live Application:** https://keyrorent-ai-assistant-ewaxixsaymirxeatsimid6.streamlit.app/
 - **Backend API:** https://keyrorent-ai-assistant.onrender.com
+- **Published Agensi Skill:** https://www.agensi.io/skills/keyrorent-multilingual-vehicle-rental-support-assistant
+- **Join through my referral link:** https://www.agensi.io/r/KRISHNABHUKYA
 - **Backend Health Check:** https://keyrorent-ai-assistant.onrender.com/health
 
 Backend health endpoint:
@@ -140,16 +142,6 @@ streamlit run streamlit_app.py
 - Does not perform actual bookings, cancellations, payments, or refunds.
 - Production use requires verified rental policies and secure backend integrations.
 
-## 👨‍💻 Author
-
-**Krishna**
-
-Generative AI Enthusiast | B.Tech ECE Graduate
-
-[GitHub Profile](https://github.com/krishnainnovator2535-art)
-
----
-
 ## Testing & Documentation
 
 The KeyroRent Agent Skill v1.3.0 was tested through Claude Desktop using Agensi MCP.
@@ -162,3 +154,13 @@ The KeyroRent Agent Skill v1.3.0 was tested through Claude Desktop using Agensi 
 ### Testing Report
 
 [View KeyroRent Agent Skill v1.3.0 Testing Report](docs/TESTING-REPORT-v1.3.0.md)
+
+## 👨‍💻 Author
+
+**Krishna**
+
+Generative AI Enthusiast | B.Tech ECE Graduate
+
+[GitHub Profile](https://github.com/krishnainnovator2535-art)
+
+---

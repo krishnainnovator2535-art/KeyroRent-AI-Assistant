@@ -147,3 +147,18 @@ streamlit run streamlit_app.py
 Generative AI Enthusiast | B.Tech ECE Graduate
 
 [GitHub Profile](https://github.com/krishnainnovator2535-art)
+
+---
+
+## Testing & Documentation
+
+The KeyroRent Agent Skill v1.3.0 was tested through Claude Desktop using Agensi MCP.
+
+- Fresh Chat Testing: 5/5 test scenarios passed.
+- Tested English, Telugu, and Roman Telugu interactions.
+- Verified booking, payment, cancellation, refund, and availability limitations.
+- Checked safe handling of private booking information.
+
+### Testing Report
+
+[View KeyroRent Agent Skill v1.3.0 Testing Report](docs/TESTING-REPORT-v1.3.0.md)
